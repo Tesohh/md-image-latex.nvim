@@ -17,7 +17,7 @@ The plugin does not touch any LSP setting.
 ## Install
 
 ```lua
-vim.pack.add({ "https://github.com/<you>/md-image-latex.nvim" })
+vim.pack.add({ "https://github.com/Tesohh/md-image-latex.nvim" })
 ```
 
 `setup()` is optional.
